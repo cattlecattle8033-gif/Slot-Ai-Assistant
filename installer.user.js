@@ -1,4 +1,3 @@
-
 // ==UserScript==
 // @name         龍盈科技【電子AI輔助程式】-1230
 // @namespace    https://mtbaccarat.local
@@ -14,8 +13,8 @@
 // @run-at       document-start
 // @grant        unsafeWindow
 // @require      https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/Slot-Ai-Assistant
-// @updateURL    https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/user.js
-// @downloadURL  https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/user.js
+// @updateURL    https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/installer.user.js
+// @downloadURL  https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/installer.user.js
 // ==/UserScript==
 
 (function () {
