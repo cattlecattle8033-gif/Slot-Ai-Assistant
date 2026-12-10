@@ -12,8 +12,9 @@
 // @match        *://ags.mtag88bet.com/*
 // @run-at       document-start
 // @grant        unsafeWindow
-// @require     https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/Slot-Ai-Assistant?token=GHSAT0AAAAAAESQFWB5AQGGKAKGPVT7XVTY2Y2TCVA
-// @downloadURL  https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/user.js?token=GHSAT0AAAAAAESQFWB5CE2BUYZDN4GHFBS62Y2TDPA
+// @require      https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/user.js
+// @updateURL    https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/installer.user.js
+// @downloadURL  https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/installer.user.js
 // @require      https://githubusercontent.com
 // ==/UserScript==
 
