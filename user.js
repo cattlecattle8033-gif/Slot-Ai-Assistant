@@ -12,7 +12,7 @@
 // @match        *://ags.mtag88bet.com/*
 // @run-at       document-start
 // @grant        unsafeWindow
-// @require     https://raw.githubusercontent.com/cattlecattle8033-gif/MT/main/MT_Baccarat_Source.js
+// @require     https://raw.githubusercontent.com/cattlecattle8033-gif/Slot-Ai-Assistant/main/Slot-Ai-Assistant?token=GHSAT0AAAAAAESQFWB5AQGGKAKGPVT7XVTY2Y2TCVA
 // @downloadURL  https://raw.githubusercontent.com/cattlecattle8033-gif/MT/main/installer.user.js
 // @require      https://githubusercontent.com
 // ==/UserScript==
